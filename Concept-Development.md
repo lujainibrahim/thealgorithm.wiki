@@ -2,11 +2,11 @@ We live in the age of algorithmically-curated short-form video feeds. TikTok is 
  
 While research on how these systems function, fail, and harm is prevalent in computer science and related fields, the public’s understanding of “The Algorithm” is extremely limited. Our project aims to demystify what recommender systems entail, how they’re trained, and how they’re “gamed” by users — focusing on algorithmically-curated video feeds. Our project will interrogate well-studied concepts such as profiling, algorithmic amplification, exploration vs exploitation, content variety, and more. Increasing public awareness and accessibility of the vocabulary used in the development, deployment, and regulation of recommender systems empowers people to understand where their agency starts and ends and what prospective avenues of change look like, leading to more transparent and accountable development.
 
-# Research on Recommender Systems
+## Research on Recommender Systems
 
-# Relevant Organizations and Other Projects
+## Relevant Organizations and Other Projects
 
-# Other Sources of Visual and Web Inspiration
+## Other Sources of Visual and Web Inspiration
  
 
 
