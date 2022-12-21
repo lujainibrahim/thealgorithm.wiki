@@ -1,0 +1,12 @@
+We live in the age of algorithmically-curated short-form video feeds. TikTok is the [fastest growing](https://www.forbes.com/sites/marisadellatto/2021/09/27/tiktok-hits-1-billion-monthly-active-users/) social media app of today whose appeal pushed practically every other social media platform to introduce a similar algorithmically-curated video feature. The recommendation algorithm that powers the platform is at the center of discourse on TikTok’s success as well as its failures and harms. Users of TikTok, who are overwhelmingly young people, describe “The Algorithm” and its eerily accurate recommendations as this greater-than-life force that can see right through them. With this attention has come great media coverage and research on the impact of recommender systems, the design of associated user interfaces, the harms these algorithms may inflict (e.g. recent [reports](https://counterhate.com/research/deadly-by-design/?utm_source=tw_organic&utm_medium=social&utm_content=report&utm_campaign=deadly-by-design) that they push eating disorders and self-harm into young users’ feeds), as well as the policy challenges moving forward. 
+ 
+While research on how these systems function, fail, and harm is prevalent in computer science and related fields, the public’s understanding of “The Algorithm” is extremely limited. Our project aims to demystify what recommender systems entail, how they’re trained, and how they’re “gamed” by users — focusing on algorithmically-curated video feeds. Our project will interrogate well-studied concepts such as profiling, algorithmic amplification, exploration vs exploitation, content variety, and more. Increasing public awareness and accessibility of the vocabulary used in the development, deployment, and regulation of recommender systems empowers people to understand where their agency starts and ends and what prospective avenues of change look like, leading to more transparent and accountable development.
+
+# Research on Recommender Systems
+
+# Relevant Organizations and Other Projects
+
+# Other Sources of Visual and Web Inspiration
+ 
+
+
