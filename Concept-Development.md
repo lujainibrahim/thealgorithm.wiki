@@ -9,7 +9,7 @@ While research on how these systems function, fail, and harm is prevalent in com
 * [Does this button work? Investigating YouTube’s ineffective user controls](https://foundation.mozilla.org/en/youtube/user-controls/?utm_source=twitter&utm_campaign=youtuberr2022&utm_medium=social&utm_content=launch_email), Mozilla Foundation
 * [Towards Responsible Recommending](https://foundation.mozilla.org/en/research/library/towards-responsible-recommending/towards-responsible-recommending-report/), Maximilian Gahntz
 * [Algorithmic amplification of politics on Twitter](https://cdn.cms-twdigitalassets.com/content/dam/blog-twitter/official/en_us/company/2021/rml/Algorithmic-Amplification-of-Politics-on-Twitter.pdf), Huszár et al. 
-*
+* [What China’s Algorithm Registry Reveals about AI Governance](https://carnegieendowment.org/2022/11/02/how-food-delivery-workers-shaped-chinese-algorithm-regulations-pub-88310), Matt Sheehan & Sharon Du
 
 ## Other Sources of Visual and Web Inspiration
 * [Multiplicity](https://www.multiplicity.tech/)
