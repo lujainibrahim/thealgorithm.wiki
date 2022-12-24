@@ -14,7 +14,7 @@ While research on how these systems function, fail, and harm is prevalent in com
 ## Other Sources of Visual and Web Inspiration
 * [Multiplicity](https://www.multiplicity.tech/)
 * [Split Screen: How Different Are Americans’ Facebook Feeds?](https://themarkup.org/citizen-browser/2021/03/11/split-screen?feed=women_men), [The Markup](https://themarkup.org/)
-* 
+* [How Bad Is Your Streaming Music? Our sophisticated A.I. judges your awful taste in music](https://pudding.cool/2021/10/judge-my-music/), The Pudding
  
 
 
