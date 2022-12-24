@@ -3,11 +3,13 @@ We live in the age of algorithmically-curated short-form video feeds. TikTok is 
 While research on how these systems function, fail, and harm is prevalent in computer science and related fields, the public’s understanding of “The Algorithm” is extremely limited. Our project aims to demystify what recommender systems entail, how they’re trained, and how they’re “gamed” by users — focusing on algorithmically-curated video feeds. Our project will interrogate well-studied concepts such as profiling, algorithmic amplification, exploration vs exploitation, content variety, and more. Increasing public awareness and accessibility of the vocabulary used in the development, deployment, and regulation of recommender systems empowers people to understand where their agency starts and ends and what prospective avenues of change look like, leading to more transparent and accountable development.
 
 ## Research on Recommender Systems
-* [DEADLY BY DESIGN: TikTok pushes harmful content promoting eating disorders and self-harm into young users’ feeds](https://counterhate.com/research/deadly-by-design/?utm_source=tw_organic&utm_medium=social&utm_content=report&utm_campaign=deadly-by-design), [Center for Countering Digital Hate](https://counterhate.com/)
-* [Policy Brief: Algorithms and the Perceived Legitimacy of Content Moderation](https://hai.stanford.edu/policy-brief-algorithms-and-perceived-legitimacy-content-moderation), [Stanford University Human-Centered AI](https://hai.stanford.edu/) 
+* [DEADLY BY DESIGN: TikTok pushes harmful content promoting eating disorders and self-harm into young users’ feeds](https://counterhate.com/research/deadly-by-design/?utm_source=tw_organic&utm_medium=social&utm_content=report&utm_campaign=deadly-by-design), Center for Countering Digital Hate
+* [Policy Brief: Algorithms and the Perceived Legitimacy of Content Moderation](https://hai.stanford.edu/policy-brief-algorithms-and-perceived-legitimacy-content-moderation), Stanford University Human-Centered AI
 * [An Introduction to My Project: Algorithmic amplification and society](https://knightcolumbia.org/blog/an-introduction-to-my-project-algorithmic-amplification-and-society-1), Arvind Narayanan
-
-## Relevant Organizations and Other Projects
+* [Does this button work? Investigating YouTube’s ineffective user controls](https://foundation.mozilla.org/en/youtube/user-controls/?utm_source=twitter&utm_campaign=youtuberr2022&utm_medium=social&utm_content=launch_email), Mozilla Foundation
+* [Towards Responsible Recommending](https://foundation.mozilla.org/en/research/library/towards-responsible-recommending/towards-responsible-recommending-report/), Maximilian Gahntz
+* [Algorithmic amplification of politics on Twitter](https://cdn.cms-twdigitalassets.com/content/dam/blog-twitter/official/en_us/company/2021/rml/Algorithmic-Amplification-of-Politics-on-Twitter.pdf), Huszár et al. 
+*
 
 ## Other Sources of Visual and Web Inspiration
 * [Multiplicity](https://www.multiplicity.tech/)
