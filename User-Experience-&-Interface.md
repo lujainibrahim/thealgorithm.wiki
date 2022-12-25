@@ -18,9 +18,9 @@
 
 * A pop up box tells users the social media app is in testing, and they need to help us figure out how well it works for different users. Throughout the game, the user will need to test it according to different preferences.
 * The recommendation algorithm on the left shows:
-** rating for the prioritization/value given to each action (e.g., likes, comments, shares)
-** types of content encouraged
-** types of content discouraged
+    * rating for the prioritization/value given to each action (e.g., likes, comments, shares)
+    * types of content encouraged
+    * types of content discouraged
 
 ### 3. Part 2 - DIY
 
