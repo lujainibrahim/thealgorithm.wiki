@@ -11,6 +11,7 @@ While research on how these systems function, fail, and harm is prevalent in com
 * [Algorithmic amplification of politics on Twitter](https://cdn.cms-twdigitalassets.com/content/dam/blog-twitter/official/en_us/company/2021/rml/Algorithmic-Amplification-of-Politics-on-Twitter.pdf), Huszár et al. 
 * [What China’s Algorithm Registry Reveals about AI Governance](https://carnegieendowment.org/2022/11/02/how-food-delivery-workers-shaped-chinese-algorithm-regulations-pub-88310), Matt Sheehan & Sharon Du
 * [Does this button work? Investigating Youtube's ineffective user controls](https://foundation.mozilla.org/en/youtube/user-controls/), Mozilla
+* [Algorithms as culture: Some tactics for the ethnography of algorithmic systems](https://journals.sagepub.com/doi/pdf/10.1177/2053951717738104), Nick Seaver
 
 ## Other Sources of Visual and Web Inspiration
 * [Multiplicity](https://www.multiplicity.tech/)
